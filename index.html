@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória da Gabby</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TELA INICIAL / MENU PRINCIPAL -->
+    <div id="start-screen" class="screen active">
+        <h1>Jogo da Memória da Gabby</h1>
+        <p>Escolha o modo de jogo:</p>
+        <div class="button-container">
+            <!-- Botões para modo de jogo -->
+            <button class="mode-button" data-players="1">1 Jogador (Contra Computador)</button>
+            <button class="mode-button" data-players="2">2 Jogadores (Player vs Player)</button>
+        </div>
+    </div>
+
+    <!-- TELA DO JOGO -->
+    <div id="game-screen" class="screen">
+        <header>
+            <div id="scoreboard">
+                <!-- Scores dos jogadores serão inseridos dinamicamente -->
+            </div>
+        </header>
+        <main>
+            <div class="game-board">
+                <!-- Cartas do jogo serão inseridas aqui -->
+            </div>
+            <!-- Botões para reiniciar e sair do jogo -->
+            <div class="game-buttons">
+                <button id="restart-game">Reiniciar Jogo</button>
+                <button id="exit-game">Sair do Jogo</button>
+            </div>
+        </main>
+    </div>
+    
+    <!-- TELA FINAL -->
+    <div id="end-screen" class="screen">
+        <div id="end-message"></div>
+        <button id="restart-button">Jogar Novamente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
